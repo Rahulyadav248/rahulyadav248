@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Rahulyadav248.png" width="160" alt="Rahul Yadav" />
+<img src="https://github.com/Rahulyadav248.png?v=2" width="160" alt="Rahul Yadav" />
 
 # Hi, I'm Rahul Yadav 👋
 
