@@ -48,12 +48,18 @@
 
 | Area | What I look for |
 |------|-----------------|
-| 🔓 Access Control | IDOR, privilege escalation, tenant isolation breaks |
-| 💉 Injection | XSS (context-aware), SQLi, SSTI |
-| 🔗 SSRF | Internal service access, cloud metadata exposure |
-| 🔑 Auth & Session | Account takeover, token flaws, logic bypass |
-| ☁️ Cloud | IAM misconfig, exposed buckets, leaked secrets, metadata SSRF |
-| 📱 Mobile | Insecure storage, hardcoded keys, broken auth, API abuse from apps |
+| 🔓 Access Control | IDOR / BOLA, privilege escalation, tenant isolation breaks, forced browsing, missing function-level authorization |
+| 🔑 Authentication & Session | Account takeover, password reset flaws, OTP bypass, JWT attacks (alg confusion, weak secret, kid injection), session fixation, token leakage |
+| 💉 Injection | XSS (context-aware payload selection), SQLi, SSTI, command injection, LDAP / XPath / NoSQL injection, header injection |
+| 🔗 SSRF & XXE | Internal service access, cloud metadata exposure, blind SSRF, XXE in XML/SOAP/SVG parsers |
+| 📁 File Handling | Unrestricted file upload, path traversal / LFI / RFI, zip slip, insecure deserialization |
+| 🧠 Business Logic | Race conditions, price/quantity manipulation, coupon & referral abuse, workflow bypass, negative balance, limit bypass |
+| 🌐 API Security | BOLA/BFLA, mass assignment, excessive data exposure, rate-limit bypass, GraphQL introspection & batching abuse, broken object property authorization |
+| 🍪 Client-Side | CSRF, CORS misconfiguration, clickjacking, open redirect, DOM XSS, postMessage flaws, prototype pollution |
+| ⚡ Cache & Request Smuggling | Web cache poisoning/deception, HTTP request smuggling, host header attacks |
+| ☁️ Cloud | IAM misconfig, exposed buckets, leaked secrets/keys, metadata SSRF, subdomain takeover, dangling DNS |
+| 📱 Mobile | Insecure storage, hardcoded keys, broken auth, API abuse from apps, deep-link hijacking, certificate pinning bypass |
+| 🔍 Information Disclosure | Exposed .git / .env / backups, debug endpoints, verbose errors, directory listing, source map leakage |
 
 ---
 
