@@ -39,6 +39,10 @@ Burp Suite · OWASP ZAP · SQLmap · Postman · Nmap · Linux · AWS / GCP / Azu
 | Mobile | Insecure storage, hardcoded keys, broken authentication, deep-link issues |
 | Information Disclosure | Exposed .git / .env / backups, debug endpoints, verbose errors |
 
+## Reported Findings
+
+- CSRF in forum comment submission — individual program, December 2026. Anonymized write-ups: [bugbounty_writeups](https://github.com/Rahulyadav248/bugbounty_writeups)
+
 ## Connect
 
 - HackerOne: [auraguru24](https://hackerone.com/auraguru24)
