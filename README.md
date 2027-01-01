@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/Rahulyadav248.png" width="160" alt="Rahul Yadav" />
+
 # Hi, I'm Rahul Yadav 👋
 
 ### 🔐 Cybersecurity | 🐛 Bug Bounty Hunter | 🌐 Web, API, Cloud & Mobile Security
@@ -63,7 +65,7 @@
 
 ---
 
-## 📌 Coming Soon to This Profile
+## 📌 What I'm Building Next
 
 - 📝 Bug bounty write-ups & disclosed findings
 - ✅ My per-website hunting checklist
@@ -76,7 +78,6 @@
 
 - 🐛 HackerOne: **auraguru24**
 - 📸 Instagram: [@rahuls.yadav243](https://instagram.com/rahuls.yadav243)
-- 💼 Open to: security roles, freelance security reviews & collaborations
 
 <div align="center">
 
