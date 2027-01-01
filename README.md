@@ -14,7 +14,7 @@
 
 ## About
 
-Information Security Associate focused on offensive security. I hunt vulnerabilities on real-world bug bounty programs (HackerOne), with a focus on broken access control, API authorization flaws, and context-based XSS.
+Information Security Associate focused on offensive security. I hunt vulnerabilities on real-world bug bounty programs — on HackerOne, other platforms, and individual programs run directly by companies — with a focus on broken access control, API authorization flaws, and context-based XSS.
 
 - **Web & API security** — access control (IDOR/BOLA), authentication flaws, injection, SSRF, business logic
 - **Cloud security** — AWS / GCP / Azure, IAM misconfigurations, exposed secrets and storage, metadata services
