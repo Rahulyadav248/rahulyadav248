@@ -2,7 +2,7 @@
 
 # Hi, I'm Rahul Yadav 👋
 
-### 🔐 Cybersecurity | 🐛 Bug Bounty Hunter | 🌐 Web & API Security
+### 🔐 Cybersecurity | 🐛 Bug Bounty Hunter | 🌐 Web, API, Cloud & Mobile Security
 
 *Finding and reporting vulnerabilities in web applications and APIs.*
 
@@ -17,7 +17,8 @@
 - 🎯 **Information Security Associate** focused on offensive security
 - 🐛 **Bug bounty hunter** — hunting on real-world programs (HackerOne)
 - 🔍 Special interest in **broken access control, IDOR, XSS (context-based payload selection), SSRF & API authorization flaws**
-- ☁️ Exploring **cloud & API security** — AWS / GCP / Azure, IAM misconfigurations, exposed secrets, metadata services
+- ☁️ **Cloud security** — AWS / GCP / Azure, IAM misconfigurations, exposed secrets, storage buckets, metadata services (SSRF → cloud takeover chains)
+- 📱 **Mobile app security** — Android app testing, insecure storage, API traffic analysis, broken authentication in mobile backends
 - 📍 Based in **Jaipur, India**
 - 🌱 Currently sharpening: advanced web exploitation, API security testing, and security automation
 
@@ -39,7 +40,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Focus Areas**
-`Web App Pentesting` · `API Security (OWASP API Top 10)` · `Bug Bounty` · `SOC & SIEM` · `Network Security` · `Wi-Fi Security Labs`
+`Web App Pentesting` · `API Security (OWASP API Top 10)` · `Cloud Security (AWS/GCP/Azure)` · `Mobile App Security` · `Bug Bounty` · `SOC & SIEM` · `Network Security` · `Wi-Fi Security Labs`
 
 ---
 
@@ -51,7 +52,8 @@
 | 💉 Injection | XSS (context-aware), SQLi, SSTI |
 | 🔗 SSRF | Internal service access, cloud metadata exposure |
 | 🔑 Auth & Session | Account takeover, token flaws, logic bypass |
-| ☁️ Cloud | IAM misconfig, exposed buckets, leaked secrets |
+| ☁️ Cloud | IAM misconfig, exposed buckets, leaked secrets, metadata SSRF |
+| 📱 Mobile | Insecure storage, hardcoded keys, broken auth, API abuse from apps |
 
 ---
 
