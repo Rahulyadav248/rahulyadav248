@@ -4,7 +4,7 @@
 
 ### 🔐 Cybersecurity | 🐛 Bug Bounty Hunter | 🌐 Web & API Security
 
-*Breaking things legally, so attackers can't break them illegally.*
+*Finding and reporting vulnerabilities in web applications and APIs.*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Rahulyadav248&color=blueviolet&style=flat-square)
 
